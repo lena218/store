@@ -7,6 +7,13 @@
 * Во второй задаче реализовала механизм перемещения товаров между списками (Listbox) с поддержкой множественного выбора и привязкой к двойному клику мыши.
 * Результат: полностью рабочее приложение, корректно обрабатывающее действия пользователя.
 
+<img width="733" height="479" alt="Screenshot 2026-12-01 135736" src="https://github.com/user-attachments/assets/cadb85f9-6e14-420d-b699-acd06746e265" />
+
+<img width="879" height="691" alt="Screenshot 2026-12-01 135746" src="https://github.com/user-attachments/assets/a514e1dd-4c93-4f94-af9c-2c4f04492cfa" />
+
+
+<img width="1070" height="696" alt="Screenshot 2026-12-01 135753" src="https://github.com/user-attachments/assets/9c16d46c-e568-4464-bb18-6d314d11d28d" />
+
 ## Как запустить
 Для запуска приложения необходим установленный Python (версия 3.x). Встроенная библиотека `tkinter` не требует дополнительной установки.
 
