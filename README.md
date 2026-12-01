@@ -13,3 +13,7 @@
 Откройте терминал в папке с проектом и выполните:
 ```bash
 python store.py
+
+<img width="733" height="479" alt="Screenshot 2026-12-01 135736" src="https://github.com/user-attachments/assets/09f3db6d-47ed-40d6-8f42-38dacade03b0" />
+<img width="1070" height="696" alt="Screenshot 2026-12-01 135753" src="https://github.com/user-attachments/assets/a6ed2e18-afaf-462f-882b-b9c7e7871653" />
+<img width="879" height="691" alt="Screenshot 2026-12-01 135746" src="https://github.com/user-attachments/assets/d1f9146f-5335-4024-810c-878e6fd72c52" />
